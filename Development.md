@@ -1,4 +1,6 @@
-# Hosting on Vercel
+# Local Development
+
+# Deploying the Application on Vercel
 The Next.js frontend is deployed on Vercel. The following steps can be followed to deploy it:
  1. Create an account at https://vercel.com/
  2. Create a new project. Give it a relevant title like "bytesize-insights-frontend"
