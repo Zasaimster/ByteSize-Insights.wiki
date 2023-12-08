@@ -1,0 +1,3 @@
+In order to work on ByteSize Insights locally, be sure to check the information on our project's [README](https://github.com/Zasaimster/ByteSize-Insights?tab=readme-ov-file#local-development).
+
+There is a section that discusses the necessary information for installing the service. Additionally, there are documented instructions for developing the [frontend](https://github.com/Zasaimster/ByteSize-Insights?tab=readme-ov-file#frontend), [backend](https://github.com/Zasaimster/ByteSize-Insights?tab=readme-ov-file#backend), and [lambda](https://github.com/Zasaimster/ByteSize-Insights?tab=readme-ov-file#lambda-function) function.
