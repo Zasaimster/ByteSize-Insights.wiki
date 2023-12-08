@@ -3,6 +3,12 @@ In order to work on ByteSize Insights locally, be sure to check the information 
 
 There is a section that discusses the necessary information for installing the service. Additionally, there are documented instructions for developing the [frontend](https://github.com/Zasaimster/ByteSize-Insights?tab=readme-ov-file#frontend), [backend](https://github.com/Zasaimster/ByteSize-Insights?tab=readme-ov-file#backend), and [lambda](https://github.com/Zasaimster/ByteSize-Insights?tab=readme-ov-file#lambda-function) function.
 
+## Frontend
+The frontend is a Next.js application written in Typescript. Additionally, it is styled using TailwindCSS. The logic is separated into a few key components within the pages. There is a navbar which contains the sign up / login modal. Additionally, we make use of a modular card component which displays the repository information. The PR summary page is rendered by mapping over the PR summaries that the API returns to us.
+
+## Backend
+The backend is written in FastAPI. It hosts our API which contain authentication, user information, and Github API routes. These routes are all essential to enable users to navigate through the application. Additionally, the Github API routes are used to populate our database through the AWS Lambda cron job. This cron job calls the `/summarizeAllPullRequests` endpoint which parses through all of the stored repositories, their most recent PRs, and summarized them by leveraging the ChatGPT API! This job runs once a week and creates the relevant data users are interested in. 
+
 # Deploying the Application on Vercel
 The Next.js frontend is deployed on Vercel. The following steps can be followed to deploy it:
  1. Create an account at https://vercel.com/
