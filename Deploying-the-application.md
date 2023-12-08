@@ -12,5 +12,3 @@ The FastAPI backend is also deployed on Vercel. The following steps can be follo
  2. Your GitHub account should already be linked to Vercel. Select this repository from the list of repositories.
  3. Under "Framework Preset" select "Other". 
  4. Follow the default build and output settings. Click deploy and try out your hosted backend API!
-
-# AWS Lambda Function
